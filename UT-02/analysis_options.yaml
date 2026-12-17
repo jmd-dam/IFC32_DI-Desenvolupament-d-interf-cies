@@ -1,0 +1,14 @@
+# Sin paquetes de lint externos: reglas nativas del analizador Dart.
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - web/**
+    - linux/**
+linter:
+  rules:
+    - avoid_print
+    - prefer_const_constructors
+    - prefer_const_declarations
+    - prefer_final_fields
+    - use_build_context_synchronously
